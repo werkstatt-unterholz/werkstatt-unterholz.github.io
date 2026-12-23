@@ -31,7 +31,7 @@ Wir bearbeiten ein rohes Klotzbrett zu einem fertigen Schneidebrett, das du am E
 
 Dieser Kurs ist Voraussetzung, wenn du als Vielnutzer-Mitglied die Werkstatt selbstständig nutzen willst.
 
-**Daten**: 9. und 23. Juni, 8. und 22. September, 10. und 24. November  
+**Daten**: 12. und 19. Januar, 2. und 16. März, 11. und 25. Mai, 6. und 13. Juli, 14. und 28. September, 16. und 30. November  
 **Zeit**: Zweimal Dienstagabend 18:15 – 21:45 Uhr  
 **Durchführung**: Der Kurs findet bei 3 bis 5 Anmeldungen statt  
 **Kosten**: CHF 100 für Vereinsmitglieder / CHF 200 für Externe  
